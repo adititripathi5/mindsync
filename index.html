@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>MindSync</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>MindSync 🌿</h1>
+
+<div class="mood">
+  <h2>How are you feeling?</h2>
+  <button onclick="setMood('happy')">😊</button>
+  <button onclick="setMood('okay')">😐</button>
+  <button onclick="setMood('sad')">😞</button>
+</div>
+
+<p id="suggestion">Select your mood to get a suggestion</p>
+
+<div class="todo">
+  <h2>To-Do List</h2>
+  <input type="text" id="task" placeholder="Enter task">
+  <button onclick="addTask()">Add</button>
+  <ul id="list"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
